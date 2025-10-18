@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rogue Array Blog
+
+## About
+
+Born from a desire to try making a simple blogging platform with a built-in content management system.
+
+### Features
+
+- Simplicity
+- Article Tagging
+- Article Searching by Title, Summary, Content, and Tags
+- Markdown Article Editor
+- OAuth Authentication for Admin Pages
+
+### Built With
+
+- ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+- ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+- ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
 
 ## Getting Started
 
-First, run the development server:
-
-```bash
+1. Clone the repo
+``` 
+git clone https://bithub.com/melockwood94/bloggy
+```
+2. Install NPM pages
+```
+npm install
+```
+3. Build the databases
+```
+npx prisma migrate dev
+npx @better-auth/cli migrate --config=./src/utils/auth/auth.ts
+```
+4. Copy the .env.example file and change the name to .env
+5. Configure the OAuth environment variables to your requirements
+6. Start the server
+```
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Accessing the Admin Pages
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The admin pages can be accessed by logging in at [http://localhost:3000/admin/login](http://localhost:3000/admin/login) and then navigating to [http://localhost:3000/admin](http://localhost:3000/admin). From here you can create and edit articles and tags.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Roadmap
 
-## Learn More
+- [ ] Dockerize the application.
+- [ ] Add functionality to upload images to the gallery and use uploaded images in articles.
 
-To learn more about Next.js, take a look at the following resources:
+## Screenshots
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+![Home Page](./documentation/images/home_page.png "Home Page")
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+![Article View](./documentation/images/article_view.png "Article View")
 
-## Deploy on Vercel
+![Admin Console](./documentation/images/admin_console.png "Admin Console")
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+![Article Console](./documentation/images/article-console.png "Article Console")
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+![Article Editor](./documentation/images/article_editor.png "Article Editor")

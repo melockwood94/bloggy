@@ -1,0 +1,70 @@
+#app {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 800px;
+    height: 100vh;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: .5rem;
+    padding-right: .5rem;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    padding-top: .5rem;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+main {
+    flex: 1;
+    margin-top: 2.5rem;
+}
+
+article a {
+    text-decoration: none;
+}
+
+.article-summary-card {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.article-summary-card header h2 a {
+    color: var(--bs-body-color);
+    font-weight: 600;
+}
+
+.article-summary-card > a {
+    font-weight: 600;
+}
+
+.article-dates p {
+    color: #6c757d;
+}
+
+.article-tags {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.article-tags p {
+    border: solid;
+    border-width: 1px;
+    border-radius: .25rem;
+    padding-top: .25rem;
+    padding-bottom: .25rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
