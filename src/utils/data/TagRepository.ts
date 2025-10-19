@@ -1,6 +1,4 @@
-import { PrismaClient } from "@/generated/prisma";
-
-const db = new PrismaClient();
+import { db } from "./DataProvider";
 
 export type TagCreateDto = {
     tag: string,

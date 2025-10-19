@@ -1,6 +1,5 @@
-import { Prisma, PrismaClient } from "@/generated/prisma";
-
-const db = new PrismaClient();
+import { Prisma } from "@/generated/prisma";
+import { db } from "./DataProvider";
 
 export type ArticleWithTags = Prisma.ArticleGetPayload<{include: {tags: true}}>
 
